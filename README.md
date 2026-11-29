@@ -92,7 +92,8 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
   everyone's best laps appear on team leaderboards and in lap comparisons (a folder your team shares on Google Drive,
   OneDrive or Dropbox works too). Share any other lap with a note, and the **Library** tab lists every team lap to
   filter and compare (any two, or one against your own best), with a message when a teammate shares a lap or sets a
-  new best. Only your own laps go up, and only your group sees them.
+  new best. Only your own laps go up, and only your group sees them. The group owner can also have personal bests
+  posted to a Discord channel (paste a channel webhook link under *Team → Online*).
 - **Garage 61 (iRacing)**: in lap analysis, *Compare with → Garage 61 laps…* lists your and your Garage 61 teammates'
   laps for that car and track (with a personal access token from garage61.net) and brings one in with its telemetry
   (Garage 61 Pro).
