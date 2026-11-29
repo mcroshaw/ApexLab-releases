@@ -12,6 +12,12 @@ what you find.
 Get **ApexLab-win-x64.zip** from the [latest release](../../releases/latest). Windows 10 or 11, 64-bit. Nothing else
 to install.
 
+**Using SimHub instead?** Friends who don't run ApexLab can still share laps with your group: get
+**ApexLab-SimHub-plugin.zip** from the same release. Copy **ApexLab.SimHub.dll** next to `SimHubWPF.exe` (close SimHub
+first), enable **ApexLab** under *Add/remove features*, then sign in with Discord on its page with the group's invite
+link. It shares your best clean lap for each car and track from any sim SimHub reads (ACC, Assetto Corsa, rFactor 2,
+F1 and more).
+
 ## Install
 
 1. Unzip `ApexLab-win-x64.zip` anywhere (e.g. `Documents\ApexLab`).
@@ -87,6 +93,9 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
   OneDrive or Dropbox works too). Share any other lap with a note, and the **Library** tab lists every team lap to
   filter and compare (any two, or one against your own best), with a message when a teammate shares a lap or sets a
   new best. Only your own laps go up, and only your group sees them.
+- **Garage 61 (iRacing)**: in lap analysis, *Compare with → Garage 61 laps…* lists your and your Garage 61 teammates'
+  laps for that car and track (with a personal access token from garage61.net) and brings one in with its telemetry
+  (Garage 61 Pro).
 
 ## Your data
 
