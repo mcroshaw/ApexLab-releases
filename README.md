@@ -2,7 +2,7 @@
 
 ApexLab records your laps from **iRacing**, **Le Mans Ultimate**, **RaceRoom**, **Automobilista 2** and
 **Project Motor Racing**, and helps you find time: lap comparisons, corner-by-corner coaching, setup advice, a pit
-stop planner and overlays drawn over the sim. It runs on your own PC; nothing is uploaded anywhere.
+stop planner and overlays drawn over the sim. It runs on your own PC; nothing is uploaded anywhere except to the team you choose to share with.
 
 This repository is for downloads and feedback only. ApexLab is a test build: expect rough edges, and please tell us
 what you find.
@@ -82,10 +82,11 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
 - **Setups**: compare any two setups side by side. **Learn**: what every setting does.
 - **Strategy**: fuel and pit stop planning for longer races.
 - **Conditions**: the track and weather recorded with every lap, saved as presets to drive them again offline.
-- **Team**: optional. Point it at a folder your team shares (Google Drive, OneDrive, Dropbox…) and everyone's
-  best laps appear on team leaderboards and in lap comparisons. Share any other lap too, with a note, and the
-  **Library** tab lists every lap in the folder to filter and compare (any two, or one against your own best), with a
-  message when a teammate shares a lap or sets a new best.
+- **Team**: optional. Sign in with Discord under *Team → Online*, make a group or join one from an invite link, and
+  everyone's best laps appear on team leaderboards and in lap comparisons (a folder your team shares on Google Drive,
+  OneDrive or Dropbox works too). Share any other lap with a note, and the **Library** tab lists every team lap to
+  filter and compare (any two, or one against your own best), with a message when a teammate shares a lap or sets a
+  new best. Only your own laps go up, and only your group sees them.
 
 ## Your data
 
