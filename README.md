@@ -83,7 +83,9 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
 - **Strategy**: fuel and pit stop planning for longer races.
 - **Conditions**: the track and weather recorded with every lap, saved as presets to drive them again offline.
 - **Team**: optional. Point it at a folder your team shares (Google Drive, OneDrive, Dropbox…) and everyone's
-  best laps appear on team leaderboards and in lap comparisons.
+  best laps appear on team leaderboards and in lap comparisons. Share any other lap too, with a note, and the
+  **Library** tab lists every lap in the folder to filter and compare (any two, or one against your own best), with a
+  message when a teammate shares a lap or sets a new best.
 
 ## Your data
 
