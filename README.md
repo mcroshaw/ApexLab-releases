@@ -85,7 +85,7 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
 - **Setup advice**: a chat with Scotty, your setup engineer. He reads your laps and suggests changes (for LMU he can
   write them to a new setup file). Tell him when something is at its limit ("the rear bar's already maxed") and
   he remembers it for that car and suggests something else.
-- **Setups**: compare any two setups side by side. **Learn**: what every setting does.
+- **Setups**: compare any two setups side by side, your teammates' included: iRacing and LMU laps you share carry their setup, and a teammate's LMU setup can be added to your game. **Learn**: what every setting does.
 - **Strategy**: fuel and pit stop planning for longer races.
 - **Conditions**: the track and weather recorded with every lap, saved as presets to drive them again offline.
 - **Team**: optional. Sign in with Discord under *Team → Online*, make a group or join one from an invite link, and
