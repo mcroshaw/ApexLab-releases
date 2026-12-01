@@ -101,8 +101,13 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
 ## Your data
 
 Everything lives in `%LOCALAPPDATA%\ApexLab` (database, settings). ApexLab copies the lap database once a day to
-the `backup` folder there and keeps the last 7 copies. To update, close ApexLab and replace the unzipped folder with
-the new one; your data stays.
+the `backup` folder there and keeps the last 7 copies.
+
+## Updates
+
+From 0.1.59 on, ApexLab checks for a new release when it starts. When one is out, a bar at the top of the page
+offers **Update and restart**: it downloads the new version, checks it, swaps it in and restarts; your data stays.
+On 0.1.58 or older, update once by hand: close ApexLab (Exit) and replace the unzipped folder with the new one.
 
 ## Feedback
 
