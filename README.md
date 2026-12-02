@@ -82,6 +82,9 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
   speed, then Level 3 precision), and each corner shows how much of the grip you use on entry, mid-corner and exit.
   Ted also reads the shape of each corner (consistency lap to lap, the gap between brake and throttle, how much of
   the turning is done before you accelerate), and Scotty says what to try in the driving before changing the setup.
+  Consistency is rated Elite to Terrible as a share of the lap, compared within each stint with the drift, track
+  temperature swings and wet/dry changes taken out; in online iRacing sessions ApexLab times the other drivers too
+  and shows how consistent drivers are at each iRating.
 - **Setup advice**: a chat with Scotty, your setup engineer. He reads your laps and suggests changes (for LMU he can
   write them to a new setup file). Tell him when something is at its limit ("the rear bar's already maxed") and
   he remembers it for that car and suggests something else.
