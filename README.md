@@ -100,6 +100,9 @@ No sim to hand? Start it with `ApexLab.exe --demo` for a simulated car on a test
 - **Garage 61 (iRacing)**: in lap analysis, *Compare with → Garage 61 laps…* lists your and your Garage 61 teammates'
   laps for that car and track (with a personal access token from garage61.net) and brings one in with its telemetry
   (Garage 61 Pro).
+- **Reference laps and conditions**: lap analysis compares against the fastest lap available for the car and track (a
+  teammate's, an online driver's or a Garage 61 lap, else your own best), wet laps against wet laps, and says when the
+  reference was driven on a much hotter or cooler track. Coaching uses laps in the same conditions as your latest.
 
 ## Your data
 
